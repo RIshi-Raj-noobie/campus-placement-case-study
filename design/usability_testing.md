@@ -1,6 +1,6 @@
 ﻿# Usability Testing & Prototype Report
 
-[Figma Prototype Link](https://www.figma.com/design/hK9auOf5DUYgJ7FCOcU5Ii/Campus-Placement-Prep-Tool-%E2%80%94-MVP-Prototype?node-id=0-1&t=ceM9nKOQ1S43xZt7-1)
+[Figma Prototype Link](https://www.figma.com/proto/hK9auOf5DUYgJ7FCOcU5Ii/Campus-Placement-Prep-Tool-%E2%80%94-MVP-Prototype?node-id=1-2&p=f&t=ceM9nKOQ1S43xZt7-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2)
 
 ---
 
