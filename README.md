@@ -1,4 +1,4 @@
-﻿[![SQL Analysis Verification](https://github.com/RIshi-Raj-noobie/campus-placement-case-study/actions/workflows/sql-check.yml/badge.svg)](https://github.com/RIshi-Raj-noobie/campus-placement-case-study/actions/workflows/sql-check.yml)
+[![SQL Analysis Verification](https://github.com/RIshi-Raj-noobie/campus-placement-case-study/actions/workflows/sql-check.yml/badge.svg)](https://github.com/RIshi-Raj-noobie/campus-placement-case-study/actions/workflows/sql-check.yml)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-336791?logo=postgresql&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-Prototype-F24E1E?logo=figma&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
