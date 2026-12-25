@@ -1,0 +1,13 @@
+﻿services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: campus_placement_db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: placement_analysis
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./data:/data
+      - ./sql:/sql

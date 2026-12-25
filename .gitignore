@@ -1,0 +1,20 @@
+﻿# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local AI agent rules & metadata (never push to GitHub)
+GEMINI.md
+.agents/
+.antigravity/
+
+# Environment & local DB volumes
+.env
+pgdata/
+*.log
+
+# Python (if helper scripts are used)
+__pycache__/
+*.pyc
+.venv/
