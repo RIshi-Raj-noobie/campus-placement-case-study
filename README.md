@@ -42,20 +42,20 @@ Numbers from [sql/02_analysis.sql](sql/02_analysis.sql) (referenced in [docs/PRD
 
 ```text
 campus-placement-case-study/
-â”œâ”€â”€ data/
-â”‚   â”œâ”€â”€ campus_recruitment.csv
-â”‚   â””â”€â”€ nirf_placement_stats.csv
-â”œâ”€â”€ design/
-â”‚   â””â”€â”€ usability_testing.md
-â”œâ”€â”€ docs/
-â”‚   â”œâ”€â”€ PRD.md
-â”‚   â””â”€â”€ RICE_prioritization.md
-â”œâ”€â”€ sql/
-â”‚   â”œâ”€â”€ 01_schema_and_load.sql
-â”‚   â””â”€â”€ 02_analysis.sql
-â”œâ”€â”€ docker-compose.yml
-â”œâ”€â”€ LICENSE
-â””â”€â”€ README.md
+├── data/
+│   ├── campus_recruitment.csv
+│   └── nirf_placement_stats.csv
+├── design/
+│   └── usability_testing.md
+├── docs/
+│   ├── PRD.md
+│   └── RICE_prioritization.md
+├── sql/
+│   ├── 01_schema_and_load.sql
+│   └── 02_analysis.sql
+├── docker-compose.yml
+├── LICENSE
+└── README.md
 ```
 
 ---
