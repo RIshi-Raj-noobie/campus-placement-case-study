@@ -1,4 +1,4 @@
-﻿name: SQL Analysis Verification
+name: SQL Analysis Verification
 
 on:
   push:
