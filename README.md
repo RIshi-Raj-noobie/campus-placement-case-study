@@ -1,3 +1,7 @@
+﻿[![SQL Analysis Verification](https://github.com/RIshi-Raj-noobie/campus-placement-case-study/actions/workflows/sql-check.yml/badge.svg)](https://github.com/RIshi-Raj-noobie/campus-placement-case-study/actions/workflows/sql-check.yml)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-336791?logo=postgresql&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-Prototype-F24E1E?logo=figma&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 # Campus Placement Preparation Tool: Product Case Study
 
 A data-driven product case study identifying what drives campus placement outcomes and scoping an MVP to help Tier-2 and Tier-3 college students close the readiness and experience gap.
@@ -19,9 +23,9 @@ Numbers from [sql/02_analysis.sql](sql/02_analysis.sql) (referenced in [docs/PRD
 
 - **Overall Placement Rate:** **68.84%** across 215 students, with a median salary of **2.65 LPA**.
 - **Work Experience Gap:** **86.49%** placed with prior experience vs **59.57%** without (**+26.92 percentage points**).
-- **Academic Standing (`degree_p`):** Students below 60% are placed at **30.00%**, compared to **89.29%** in the 70–79.99% band.
-- **Employability Test (`etest_p`):** Scores of **80+** correspond to **79–85%** placement rates.
-- **NIRF Benchmarks:** Top 100 institutions average **80–84%** placement, while 150+ ranked institutions average **62.00%**.
+- **Academic Standing (`degree_p`):** Students below 60% are placed at **30.00%**, compared to **89.29%** in the 70â€“79.99% band.
+- **Employability Test (`etest_p`):** Scores of **80+** correspond to **79â€“85%** placement rates.
+- **NIRF Benchmarks:** Top 100 institutions average **80â€“84%** placement, while 150+ ranked institutions average **62.00%**.
 
 ---
 
@@ -38,20 +42,20 @@ Numbers from [sql/02_analysis.sql](sql/02_analysis.sql) (referenced in [docs/PRD
 
 ```text
 campus-placement-case-study/
-├── data/
-│   ├── campus_recruitment.csv
-│   └── nirf_placement_stats.csv
-├── design/
-│   └── usability_testing.md
-├── docs/
-│   ├── PRD.md
-│   └── RICE_prioritization.md
-├── sql/
-│   ├── 01_schema_and_load.sql
-│   └── 02_analysis.sql
-├── docker-compose.yml
-├── LICENSE
-└── README.md
+â”œâ”€â”€ data/
+â”‚   â”œâ”€â”€ campus_recruitment.csv
+â”‚   â””â”€â”€ nirf_placement_stats.csv
+â”œâ”€â”€ design/
+â”‚   â””â”€â”€ usability_testing.md
+â”œâ”€â”€ docs/
+â”‚   â”œâ”€â”€ PRD.md
+â”‚   â””â”€â”€ RICE_prioritization.md
+â”œâ”€â”€ sql/
+â”‚   â”œâ”€â”€ 01_schema_and_load.sql
+â”‚   â””â”€â”€ 02_analysis.sql
+â”œâ”€â”€ docker-compose.yml
+â”œâ”€â”€ LICENSE
+â””â”€â”€ README.md
 ```
 
 ---

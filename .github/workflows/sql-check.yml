@@ -1,0 +1,34 @@
+﻿name: SQL Analysis Verification
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify-sql:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Start PostgreSQL container
+        run: docker compose up -d
+
+      - name: Wait for PostgreSQL to be ready
+        run: |
+          for i in {1..15}; do
+            docker exec campus_placement_db pg_isready -U postgres && break
+            sleep 2
+          done
+
+      - name: Load schema and datasets
+        run: docker exec -i campus_placement_db psql -U postgres -d placement_analysis -v ON_ERROR_STOP=1 -f /sql/01_schema_and_load.sql
+
+      - name: Run placement analysis queries
+        run: docker exec -i campus_placement_db psql -U postgres -d placement_analysis -v ON_ERROR_STOP=1 -f /sql/02_analysis.sql
+
+      - name: Tear down container
+        if: always()
+        run: docker compose down
